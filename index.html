@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NSSCE ACM Student Chapter</title>
+    
+    <meta name="description" content="The official website for the NSSCE ACM Student Chapter. Join us to explore the world of computing.">
+    <meta name="keywords" content="ACM, NSSCE, Computer Science, Technology, Coding, Workshops">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Dynamic Background Canvas -->
+    <canvas id="dynamic-bg"></canvas>
+    
+    <header>
+        <div class="navbar-container">
+        <nav class="navbar liquid-glass">
+            <a href="index.html" class="nav-logo">
+                <img src="images/acm-logo.png" alt="ACM Logo" width="40" height="40">
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="team.html" class="nav-link">Our Team</a>
+                <a href="about.html" class="nav-link">About Us</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </div>
+    </header>
+    <main class="content-wrapper">
+        <section class="hero-section">
+            <h1 class="main-heading">NSS College of Engineering<br><span class="gradient-text">ACM Student Chapter</span></h1>
+            <p class="sub-heading" style="font-family: var(--font-heading); font-size: 1.2rem;">NSSCE's premier organization for Computer Science and Information Technology.</p>
+        </section>
+
+        <section class="intro-section liquid-glass">
+            <h2>Empowering Tomorrow's Innovators</h2>
+            <p>The NSS College of Engineering ACM Student Chapter is a student-driven community under the Association for Computing Machinery (ACM) that fosters innovation, collaboration, and learning in the field of computer science and engineering. It organizes workshops, hackathons, talks, and technical events to enhance members' skills, encourage research, and build a strong peer network aligned with global ACM standards.</p>
+        </section>
+
+        <section class="home-deck-section">
+            <div class="deck-header">
+                <h2><a href="events.html">Upcoming Events</a></h2>
+                <a href="events.html" class="btn-gradient">More Events <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="card-deck-container liquid-glass">
+                <div class="card-deck horizontal-scroll">
+                    <!-- Event 1 -->
+                    <div class="card event-card">
+                        <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=1200" alt="Algorithmic Sprint 2025" class="card-img" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title">Algorithmic Sprint 2025</h3>
+                            <p class="card-date">Oct 15, 2025</p>
+                            <p class="card-text">A 24-hour competitive python programming marathon. Sharpen your algorithmic thinking with python skills.</p>
+                        </div>
+                    </div>
+                    <!-- Event 2 -->
+                    <div class="card event-card">
+                        <img src="images/AIandML.jpg" alt="AI & ML Workshop" class="card-img" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title">AI & ML Workshop</h3>
+                            <p class="card-date">Nov 02, 2025</p>
+                            <p class="card-text">Dive into the world of Artificial Intelligence with hands-on sessions on TensorFlow and PyTorch.</p>
+                        </div>
+                    </div>
+                    <!-- Event 3 -->
+                    <div class="card event-card">
+                        <img src="images/cyberSecurity.jpg" alt="CyberSec Summit" class="card-img" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title">CyberSec Summit</h3>
+                            <p class="card-date">Nov 18, 2025</p>
+                            <p class="card-text">Learn about ethical hacking, network security, and cryptography from industry experts.</p>
+                        </div>
+                    </div>
+                    <!-- Event 4 -->
+                    <div class="card event-card">
+                        <img src="images/introToDjango.jpg" alt="Intro to Django" class="card-img" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title">Intro to Django</h3>
+                            <p class="card-date">Dec 05, 2025</p>
+                            <p class="card-text">Build and deploy your first web application with Python and Django. A beginner-friendly workshop.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-deck-section">
+            <div class="deck-header">
+                <h2><a href="team.html">Meet The Team</a></h2>
+                <a href="team.html" class="btn-gradient">More Members <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="card-deck-container liquid-glass">
+                <div class="card-deck horizontal-scroll">
+                    <!-- Faculty Advisor -->
+                    <div class="card team-card">
+                        <img src="images/syamSankar.png" alt="Dr. Syam Sankar" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Dr. Syam Sankar</h3>
+                            <p class="card-text-role">Faculty Advisor</p>
+                        </div>
+                    </div>
+                    <!-- Chairperson -->
+                    <div class="card team-card">
+                        <img src="images/members/bensenBiju.jpg" alt="Bensen Biju" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Bensen Biju</h3>
+                            <p class="card-text-role">Chairperson</p>
+                        </div>
+                    </div>
+                    <!-- Secretary -->
+                    <div class="card team-card">
+                        <img src="images/members/christySebastian.jpg" alt="Christy Sebastian" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Christy Sebastian</h3>
+                            <p class="card-text-role">Secretary</p>
+                        </div>
+                    </div>
+                    <!-- Treasurer -->
+                    <div class="card team-card">
+                        <img src="images/members/drisyaA.jpg" alt="Drisya A" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Drisya A</h3>
+                            <p class="card-text-role">Treasurer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="join-us-section">
+            <h2>Why Join Us?</h2>
+            <div class="benefits-container">
+                <ul>
+                    <li><i class="fas fa-check-circle"></i> Access exclusive workshops & seminars.</li>
+                    <li><i class="fas fa-check-circle"></i> Network with industry professionals and peers.</li>
+                    <li><i class="fas fa-check-circle"></i> Build your portfolio with hands-on projects.</li>
+                    <li><i class="fas fa-check-circle"></i> Compete in national and international contests.</li>
+                </ul>
+                <a href="about.html" class="btn-gradient">Learn More & Join</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="team.html">Our Team</a>
+                <a href="about.html">About Us</a>
+            </div>
+            <div class="footer-socials">
+                <a href="mailto:syamsankar@nssce.ac.in" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.instagram.com/acmnssce/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/acm-nssce/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                 <a href="https://github.com/placeholder" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="footer-contact">
+                <p>For website issues, contact the <a href="mailto:24b789@nssce.ac.in">Web Administrator</a>.</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 NSSCE ACM Student Chapter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

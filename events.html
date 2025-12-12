@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events - NSSCE ACM Student Chapter</title>
+    
+    <meta name="description" content="The official website for the NSSCE ACM Student Chapter. Join us to explore the world of computing.">
+    <meta name="keywords" content="ACM, NSSCE, Computer Science, Technology, Coding, Workshops">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Dynamic Background Canvas -->
+    <canvas id="dynamic-bg"></canvas>
+    
+    <header>
+        <div class="navbar-container">
+        <nav class="navbar liquid-glass">
+            <a href="index.html" class="nav-logo">
+                <img src="images/acm-logo.png" alt="ACM Logo" width="40" height="40">
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="events.html" class="nav-link active">Events</a>
+                <a href="team.html" class="nav-link">Our Team</a>
+                <a href="about.html" class="nav-link">About Us</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </div>
+    </header>
+    <main class="content-wrapper">
+        <section class="page-section">
+            <h1 class="page-heading gradient-text">Our Events</h1>
+            <p class="page-subheading">A look at our past, present, and future workshops, competitions, and seminars.</p>
+            
+            <div class="events-grid-container liquid-glass">
+                <div class="events-grid">
+                    <!-- Event 1 -->
+                    <div class="card event-card-full">
+                        <div class="card-img-container">
+                            <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?ixlib=rb-4.0.3&q=85&fm=jpg&crop=entropy&cs=srgb&w=1200" alt="Algorithmic Sprint 2025" class="card-img" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Algorithmic Sprint 2025</h3>
+                            <p class="card-date">Oct 15, 2025</p>
+                            <p class="card-text">A 24-hour competitive python programming marathon. Sharpen your algorithmic thinking with python skills.</p>
+                        </div>
+                    </div>
+                    <!-- Event 2 -->
+                    <div class="card event-card-full">
+                        <div class="card-img-container">
+                            <img src="images/AIandML.jpg" alt="AI & ML Workshop" class="card-img" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">AI & ML Workshop</h3>
+                            <p class="card-date">Nov 02, 2025</p>
+                            <p class="card-text">Dive into the world of Artificial Intelligence with hands-on sessions on TensorFlow and PyTorch.</p>
+                        </div>
+                    </div>
+                    <!-- Event 3 -->
+                    <div class="card event-card-full">
+                        <div class="card-img-container">
+                            <img src="images/cyberSecurity.jpg" alt="CyberSec Summit" class="card-img" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">CyberSec Summit</h3>
+                            <p class="card-date">Nov 18, 2025</p>
+                            <p class="card-text">Learn about ethical hacking, network security, and cryptography from industry experts.</p>
+                        </div>
+                    </div>
+                    <!-- Event 4 -->
+                    <div class="card event-card-full">
+                        <div class="card-img-container">
+                            <img src="images/introToDjango.jpg" alt="Intro to Django" class="card-img" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Intro to Django</h3>
+                            <p class="card-date">Dec 05, 2025</p>
+                            <p class="card-text">Build and deploy your first web application with Python and Django. A beginner-friendly workshop.</p>
+                        </div>
+                    </div>
+                    <!-- Event 5 -->
+                    <div class="card event-card-full">
+                        <div class="card-img-container">
+                            <img src="images/uiUxDesignPrinciples.jpg" alt="UI/UX Design Principles" class="card-img" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">UI/UX Design Principles</h3>
+                            <p class="card-date">Jan 10, 2026</p>
+                            <p class="card-text">Master the fundamentals of user interface and user experience design with Figma.</p>
+                        </div>
+                    </div>
+                    <!-- Event 6 -->
+                    <div class="card event-card-full">
+                        <div class="card-img-container">
+                            <img src="images/cloudComputing.jpg" alt="Cloud Computing with AWS" class="card-img" loading="lazy">
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Cloud Computing with AWS</h3>
+                            <p class="card-date">Feb 22, 2026</p>
+                            <p class="card-text">Explore cloud services and infrastructure with Amazon Web Services (AWS).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="team.html">Our Team</a>
+                <a href="about.html">About Us</a>
+            </div>
+            <div class="footer-socials">
+                <a href="mailto:syamsankar@nssce.ac.in" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.instagram.com/acmnssce/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/acm-nssce/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                 <a href="https://github.com/placeholder" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="footer-contact">
+                <p>For website issues, contact the <a href="mailto:24b789@nssce.ac.in">Web Administrator</a>.</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 NSSCE ACM Student Chapter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

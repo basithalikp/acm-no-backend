@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Team - NSSCE ACM Student Chapter</title>
+    
+    <meta name="description" content="The official website for the NSSCE ACM Student Chapter. Join us to explore the world of computing.">
+    <meta name="keywords" content="ACM, NSSCE, Computer Science, Technology, Coding, Workshops">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@600;700&family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Dynamic Background Canvas -->
+    <canvas id="dynamic-bg"></canvas>
+    
+    <header>
+        <div class="navbar-container">
+        <nav class="navbar liquid-glass">
+            <a href="index.html" class="nav-logo">
+                <img src="images/acm-logo.png" alt="ACM Logo" width="40" height="40">
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="events.html" class="nav-link">Events</a>
+                <a href="team.html" class="nav-link active">Our Team</a>
+                <a href="about.html" class="nav-link">About Us</a>
+            </div>
+            <button class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+    </div>
+    </header>
+    <main class="content-wrapper">
+        <section class="page-section">
+            <h1 class="page-heading gradient-text">Our Team</h1>
+            <p class="page-subheading">The driving force behind the NSSCE ACM Student Chapter.</p>
+
+            <!-- Faculty Advisor -->
+            <h2 class="team-sub-heading">Faculty Advisor</h2>
+            <div class="team-grid-container single-card liquid-glass">
+                <div class="card team-card-full">
+                    <img src="images/syamSankar.png" alt="Dr. Syam Sankar" class="card-img-top" loading="lazy">
+                    <div class="card-body">
+                        <h3 class="card-title-team">Dr. Syam Sankar</h3>
+                        <p class="card-text-role">Faculty Advisor</p>
+                        <div class="team-socials">
+                            <a href="https://www.linkedin.com/in/syam-sankar-134b70110/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                            <a href="https://syam-nssce.github.io/syamsankar/" target="_blank"><i class="fa-solid fa-address-card"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Core Committee -->
+            <h2 class="team-sub-heading">Core Committee</h2>
+            <div class="team-grid-container liquid-glass">
+                <div class="team-grid">
+                    <div class="card team-card-full">
+                        <img src="images/members/bensenBiju.jpg" alt="Bensen Biju" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Bensen Biju</h3>
+                            <p class="card-text-role">Chairperson</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/bensen-biju-b12b78343" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Bensen8806" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/annaRose.jpg" alt="Anna Rose" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Anna Rose</h3>
+                            <p class="card-text-role">Vice Chairperson</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/anna-rose-8ab870329" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/annarosepynadath" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/christySebastian.jpg" alt="Christy Sebastian" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Christy Sebastian</h3>
+                            <p class="card-text-role">Secretary</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/christy-sebastian-3b2582347" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Christy303" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/drisyaA.jpg" alt="Drisya A" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Drisya A</h3>
+                            <p class="card-text-role">Treasurer</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/dhrisya-a-594082339" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/dhrisyarevathy" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tech Team -->
+            <h2 class="team-sub-heading">Tech Team</h2>
+            <div class="team-grid-container liquid-glass">
+                <div class="team-grid">
+                    <div class="card team-card-full">
+                        <img src="images/basithAliKP.jpg" alt="Basith Ali KP" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Basith Ali KP</h3>
+                            <p class="card-text-role">Tech Head, Web Master</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/basithalikp/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/basithalikp" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/ridaKareem.jpg" alt="Rida Kareem" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Rida Kareem</h3>
+                            <p class="card-text-role">Tech Member, Web Dev</p>
+                            <div class="team-socials">
+                                <a href="http://www.linkedin.com/in/rida-kareem" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/ridakareem" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/avaneeshR.png" alt="Avaneesh R" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Avaneesh R</h3>
+                            <p class="card-text-role">Tech Member</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/avaneesh-r-38183b348" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Avaneesh0625x" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Design Team -->
+            <h2 class="team-sub-heading">Design Team</h2>
+            <div class="team-grid-container liquid-glass">
+                <div class="team-grid">
+                    <div class="card team-card-full">
+                        <img src="images/members/ayushRKumar.jpg" alt="Ayush R Kumar" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Ayush R Kumar</h3>
+                            <p class="card-text-role">Design Head</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/ayush-r-kumar-055478329/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/Ayush2006385" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/angelSS.jpg" alt="Angel SS" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Angel SS</h3>
+                            <p class="card-text-role">Design Member</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/angel-s-s-988844348" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/AngelSS921" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/aiswaryaA.jpg" alt="Aiswarya A" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Aiswarya A</h3>
+                            <p class="card-text-role">Design Member</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/aiswarya-a-829b1833a" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/aiswarya7033kvk-sys" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/aiswaryaMp.jpg" alt="Aiswarya MP" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Aiswarya MP</h3>
+                            <p class="card-text-role">Design Member</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/aiswarya-mp-29470a336" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/aiswaryapradeep2005" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Membership Advisors -->
+            <h2 class="team-sub-heading">Membership Advisors</h2>
+            <div class="team-grid-container liquid-glass">
+                <div class="team-grid">
+                    <div class="card team-card-full">
+                        <img src="images/members/afrinAsif.jpg" alt="Afrin Asif" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Afrin Asif</h3>
+                            <p class="card-text-role">Membership Chair</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/afrin-asif-9b4a242a9/" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/afrinasif" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/placeholderMember.jpg" alt="Aditi AM" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Aditi AM</h3>
+                            <p class="card-text-role">Membership Advisor</p>
+                            <div class="team-socials">
+                                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Media Team -->
+            <h2 class="team-sub-heading">Media Team</h2>
+            <div class="team-grid-container liquid-glass">
+                <div class="team-grid">
+                    <div class="card team-card-full">
+                        <img src="images/members/placeholderMember.jpg" alt="Anulakshmi C" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Anulakshmi C</h3>
+                            <p class="card-text-role">Media Head</p>
+                            <div class="team-socials">
+                                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/placeholderMember.jpg" alt="Amna Sherin VA" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Amna Sherin VA</h3>
+                            <p class="card-text-role">Media Member</p>
+                            <div class="team-socials">
+                                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/placeholderMember.jpg" alt="Arunima N" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Arunima N</h3>
+                            <p class="card-text-role">Media Member</p>
+                            <div class="team-socials">
+                                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Team -->
+            <h2 class="team-sub-heading">Content Team</h2>
+            <div class="team-grid-container liquid-glass">
+                <div class="team-grid">
+                    <div class="card team-card-full">
+                        <img src="images/members/anaswara.jpg" alt="Anaswara VK" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Anaswara VK</h3>
+                            <p class="card-text-role">Content Head</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/anaswara-vk-11b839348" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/AnaswaraKrishna00" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/placeholderMember.jpg" alt="Anagha Gopalakrishnan" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Anagha Gopalakrishnan</h3>
+                            <p class="card-text-role">Content Writer</p>
+                            <div class="team-socials">
+                                <a href="#" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/aryananda.jpg" alt="Aryananda T" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Aryananda T</h3>
+                            <p class="card-text-role">Content Writer</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/aryananda-t-3bba2b327" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/24b165-code" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card team-card-full">
+                        <img src="images/members/alainaSanoj.jpg" alt="Alaina Sanoj" class="card-img-top" loading="lazy">
+                        <div class="card-body">
+                            <h3 class="card-title-team">Alaina Sanoj</h3>
+                            <p class="card-text-role">Content Writer</p>
+                            <div class="team-socials">
+                                <a href="https://www.linkedin.com/in/alaina-sanoj-a4837b387" target="_blank"><i class="fab fa-linkedin"></i></a>
+                                <a href="https://github.com/alainasanoj00-hue" target="_blank"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="events.html">Events</a>
+                <a href="team.html">Our Team</a>
+                <a href="about.html">About Us</a>
+            </div>
+            <div class="footer-socials">
+                <a href="mailto:syamsankar@nssce.ac.in" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                <a href="https://www.instagram.com/acmnssce/" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/company/acm-nssce/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                 <a href="https://github.com/placeholder" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+            </div>
+            <div class="footer-contact">
+                <p>For website issues, contact the <a href="mailto:24b789@nssce.ac.in">Web Administrator</a>.</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2025 NSSCE ACM Student Chapter. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
